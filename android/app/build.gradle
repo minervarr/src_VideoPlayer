@@ -46,7 +46,7 @@ android {
     // service activity_bridge.cc offers (HDR colour mode, content:// reads,
     // the soft keyboard) quietly becomes a no-op.
     sourceSets {
-        main.java.srcDirs += '../../../src_VkCanvasLbLaw/app_shell/platform/android/java'
+        main.java.srcDirs += '../../../src-vulkan-canvas-engine/app_shell/platform/android/java'
     }
 
     buildTypes {

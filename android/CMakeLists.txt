@@ -2,12 +2,12 @@ cmake_minimum_required(VERSION 3.22.1)
 project(video_player_android)
 
 # ---- Shared first-party libraries (T30): ONE checkout of each, next to the apps, never a per-app copy.
-# Siblings of this repository: src_VkCanvasLbLaw, src_VulkanFontEngine, src_VkCompute.
+# Siblings of this repository: src-vulkan-canvas-engine, src-vulkan-font-engine, src-vulkan-compute-engine.
 # Override any of them with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=... -DVKC_DIR=...
 get_filename_component(MINERVARR_ROOT "${CMAKE_CURRENT_LIST_DIR}/../.." ABSOLUTE)
-set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src_VkCanvasLbLaw"   CACHE PATH "src_VkCanvasLbLaw checkout (shared)")
-set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src_VulkanFontEngine" CACHE PATH "src_VulkanFontEngine checkout (shared)")
-set(VKC_DIR         "${MINERVARR_ROOT}/src_VkCompute"         CACHE PATH "src_VkCompute checkout (shared, optional)")
+set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src-vulkan-canvas-engine"   CACHE PATH "src-vulkan-canvas-engine checkout (shared)")
+set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src-vulkan-font-engine" CACHE PATH "src-vulkan-font-engine checkout (shared)")
+set(VKC_DIR         "${MINERVARR_ROOT}/src-vulkan-compute-engine"         CACHE PATH "src-vulkan-compute-engine checkout (shared, optional)")
 
 # Reached from app/build.gradle's externalNativeBuild.cmake.path. This is a
 # SEPARATE top-level project from the repo root's CMakeLists.txt, which builds

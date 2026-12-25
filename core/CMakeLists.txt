@@ -25,4 +25,4 @@ else()
 endif()
 
 # The tests (mkv_test, clock_test, frame_period_test) and the mkvdump instrument live in the sibling
-# repository test_VideoPlayer, which builds this one as a subproject.
+# repository test-video-player, which builds this one as a subproject.

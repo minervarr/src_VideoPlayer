@@ -6,12 +6,12 @@ cmake_minimum_required(VERSION 3.22.1)
 project(video_player C CXX)
 
 # ---- Shared first-party libraries (T30): ONE checkout of each, next to the apps, never a per-app copy.
-# Siblings of this repository: src_VkCanvasLbLaw, src_VulkanFontEngine, src_VkCompute.
+# Siblings of this repository: src-vulkan-canvas-engine, src-vulkan-font-engine, src-vulkan-compute-engine.
 # Override any of them with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=... -DVKC_DIR=...
 get_filename_component(MINERVARR_ROOT "${CMAKE_CURRENT_LIST_DIR}/.." ABSOLUTE)
-set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src_VkCanvasLbLaw"   CACHE PATH "src_VkCanvasLbLaw checkout (shared)")
-set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src_VulkanFontEngine" CACHE PATH "src_VulkanFontEngine checkout (shared)")
-set(VKC_DIR         "${MINERVARR_ROOT}/src_VkCompute"         CACHE PATH "src_VkCompute checkout (shared, optional)")
+set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src-vulkan-canvas-engine"   CACHE PATH "src-vulkan-canvas-engine checkout (shared)")
+set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src-vulkan-font-engine" CACHE PATH "src-vulkan-font-engine checkout (shared)")
+set(VKC_DIR         "${MINERVARR_ROOT}/src-vulkan-compute-engine"         CACHE PATH "src-vulkan-compute-engine checkout (shared, optional)")
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -35,7 +35,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 if(NOT EXISTS ${VK_CANVAS_DIR}/core/CMakeLists.txt)
     message(FATAL_ERROR
-        "${VK_CANVAS_DIR} not found. src_VkCanvasLbLaw, src_VulkanFontEngine and src_VkCompute are shared checkouts that live NEXT TO this app.\n"
+        "${VK_CANVAS_DIR} not found. src-vulkan-canvas-engine, src-vulkan-font-engine and src-vulkan-compute-engine are shared checkouts that live NEXT TO this app.\n"
         "Clone them beside it, or pass -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=...")
 endif()
 
@@ -103,4 +103,4 @@ else()
     message(STATUS "VideoPlayer: desktop player off (-DVP_BUILD_DESKTOP=ON to build it)")
 endif()
 
-# The tests live in the sibling repository test_VideoPlayer, which builds this one as a subproject.
+# The tests live in the sibling repository test-video-player, which builds this one as a subproject.
