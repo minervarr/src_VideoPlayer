@@ -1,0 +1,18 @@
+# Read-only reference checkouts. Kept on disk to grep mpv's Matroska demuxer
+# and its Android MediaCodec path; never built, never shipped, never tracked.
+/reference/
+
+# Build trees
+/build/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+# The NDK's per-variant build tree. It lives under app/, NOT at android/ —
+# the wrong spelling here tracked several thousand object files and ninja logs.
+/android/app/.cxx/
+/android/.cxx/
+
+# Editor / tooling
+compile_commands.json
+.cache/

@@ -1,0 +1,6 @@
+[submodule "framework/audio_engine"]
+	path = framework/audio_engine
+	url = https://github.com/minervarr/src_AudioEngine.git
+[submodule "assets/fonts"]
+	path = assets/fonts
+	url = https://github.com/minervarr/fonts
