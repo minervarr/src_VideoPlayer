@@ -4,3 +4,6 @@
 [submodule "assets/fonts"]
 	path = assets/fonts
 	url = https://github.com/minervarr/assets-fonts
+[submodule "android"]
+	path = android
+	url = https://github.com/minervarr/src-android-video-player.git
