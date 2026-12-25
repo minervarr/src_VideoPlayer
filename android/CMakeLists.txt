@@ -86,11 +86,11 @@ add_library(video_player_android SHARED
     src/main.cc
     ${REPO_ROOT}/gui/src/player_view.cc
     ${REPO_ROOT}/gui/src/video_layer.cc
-    ${REPO_ROOT}/platform/android/codec/mediacodec_video.cc
-    ${REPO_ROOT}/platform/android/codec/hdr_metadata.cc
-    ${REPO_ROOT}/platform/android/codec/hevc_annexb.cc
-    ${REPO_ROOT}/platform/android/audio/flac_output.cc
-    ${REPO_ROOT}/platform/android/fd_stream.cc
+    ${CMAKE_CURRENT_LIST_DIR}/platform/codec/mediacodec_video.cc
+    ${CMAKE_CURRENT_LIST_DIR}/platform/codec/hdr_metadata.cc
+    ${CMAKE_CURRENT_LIST_DIR}/platform/codec/hevc_annexb.cc
+    ${CMAKE_CURRENT_LIST_DIR}/platform/audio/flac_output.cc
+    ${CMAKE_CURRENT_LIST_DIR}/platform/fd_stream.cc
     ${VK_CANVAS_ANDROID_PLATFORM}/android_platform.cc
     ${NATIVE_APP_GLUE}/android_native_app_glue.c)
 
@@ -98,7 +98,7 @@ target_include_directories(video_player_android PRIVATE
     ${NATIVE_APP_GLUE}
     ${VK_CANVAS_ANDROID_PLATFORM}
     ${REPO_ROOT}/gui/src
-    ${REPO_ROOT}/platform/android
+    ${CMAKE_CURRENT_LIST_DIR}/platform
     # ae_aaudio's AAudioSink is included by path from platform/android/audio/.
     ${REPO_ROOT}/framework/audio_engine
     ${CMAKE_CURRENT_SOURCE_DIR}/generated)
