@@ -1,9 +1,9 @@
 [submodule "framework/audio_engine"]
 	path = framework/audio_engine
-	url = https://github.com/minervarr/src-audio-engine.git
+	url = https://github.com/minervarr/src_AudioEngine.git
 [submodule "assets/fonts"]
 	path = assets/fonts
 	url = https://github.com/minervarr/assets-fonts
 [submodule "android"]
 	path = android
-	url = https://github.com/minervarr/src-android-video-player.git
+	url = https://github.com/minervarr/src_android_VideoPlayer.git
